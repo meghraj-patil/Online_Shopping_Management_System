@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Products>
+  <product>
+    <company>Bajaj</company>
+    <price>30000</price>
+    <quantity>2</quantity>
+  </product>
+  <product>
+    <productname>boult</productname>
+    <price>5000</price>
+    <quantity>2</quantity>
+  </product>
+</Products>

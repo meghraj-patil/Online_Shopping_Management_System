@@ -1,0 +1,14 @@
+C:\c# Language Alpha\Login Page\Login Page\bin\Debug\net8.0\Login Page.exe
+C:\c# Language Alpha\Login Page\Login Page\bin\Debug\net8.0\Login Page.deps.json
+C:\c# Language Alpha\Login Page\Login Page\bin\Debug\net8.0\Login Page.runtimeconfig.json
+C:\c# Language Alpha\Login Page\Login Page\bin\Debug\net8.0\Login Page.dll
+C:\c# Language Alpha\Login Page\Login Page\bin\Debug\net8.0\Login Page.pdb
+C:\c# Language Alpha\Login Page\Login Page\obj\Debug\net8.0\Login Page.GeneratedMSBuildEditorConfig.editorconfig
+C:\c# Language Alpha\Login Page\Login Page\obj\Debug\net8.0\Login Page.AssemblyInfoInputs.cache
+C:\c# Language Alpha\Login Page\Login Page\obj\Debug\net8.0\Login Page.AssemblyInfo.cs
+C:\c# Language Alpha\Login Page\Login Page\obj\Debug\net8.0\Login Page.csproj.CoreCompileInputs.cache
+C:\c# Language Alpha\Login Page\Login Page\obj\Debug\net8.0\Login Page.dll
+C:\c# Language Alpha\Login Page\Login Page\obj\Debug\net8.0\refint\Login Page.dll
+C:\c# Language Alpha\Login Page\Login Page\obj\Debug\net8.0\Login Page.pdb
+C:\c# Language Alpha\Login Page\Login Page\obj\Debug\net8.0\Login Page.genruntimeconfig.cache
+C:\c# Language Alpha\Login Page\Login Page\obj\Debug\net8.0\ref\Login Page.dll
